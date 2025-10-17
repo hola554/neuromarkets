@@ -1,0 +1,7 @@
+git init
+echo "venv/" >> .gitignore
+echo ".env" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+git add .
+git commit -m "Initial project structure"
